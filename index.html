@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Menor Preço</title>
+  <meta
+    name="description"
+    content="Política de Privacidade oficial do aplicativo Menor Preço (com.menorpreco.mobile), desenvolvido por Lee Brasil para o Mercadinho Menor Preço — São Caetano."
+  />
+  <style>
+    :root {
+      --primary: #0A4DA2;
+      --primary-dark: #06326B;
+      --accent: #7FD8FF;
+      --bg: #F2F6FC;
+      --card: #FFFFFF;
+      --card-border: #D8E3F2;
+      --tint: #EFF6FF;
+      --text: #0F172A;
+      --text-secondary: #475569;
+      --text-muted: #64748B;
+      --badge-bg: #DBEAFE;
+      --badge-text: #06326B;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #2575E8;
+        --primary-dark: #071A36;
+        --accent: #7FD8FF;
+        --bg: #0B1220;
+        --card: #131D31;
+        --card-border: #223252;
+        --tint: #15243E;
+        --text: #F1F5F9;
+        --text-secondary: #CBD5E1;
+        --text-muted: #94A3B8;
+        --badge-bg: #1B3358;
+        --badge-text: #7FD8FF;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1565C0 0%, #0A4DA2 55%, var(--primary-dark) 100%);
+      color: #FFFFFF;
+      padding: 40px 20px 36px;
+      border-bottom: 4px solid var(--accent);
+      text-align: center;
+    }
+
+    .header-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(127, 216, 255, 0.18);
+      border: 1px solid rgba(127, 216, 255, 0.45);
+      color: #E0F2FE;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      font-weight: 900;
+      letter-spacing: -0.4px;
+    }
+
+    header p {
+      margin: 0;
+      color: #BAE6FD;
+      font-size: 0.98rem;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 28px auto 48px;
+      padding: 0 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    section.card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      box-shadow: 0 4px 14px rgba(6, 50, 107, 0.06);
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--badge-text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    p {
+      margin: 0 0 10px;
+      color: var(--text-secondary);
+      font-size: 0.97rem;
+    }
+
+    p:last-child,
+    ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 0.97rem;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    .info-box {
+      background: var(--tint);
+      border: 1px solid var(--card-border);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 12px;
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+    }
+
+    .info-box strong {
+      color: var(--text);
+    }
+
+    .links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .link-btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 9px 16px;
+      border-radius: 10px;
+    }
+
+    .link-btn.secondary {
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      border: 1px solid var(--card-border);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      padding: 10px 18px 40px;
+    }
+
+    code {
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <span class="badge">POLÍTICA DE PRIVACIDADE • PT-BR</span>
+      <h1>Menor Preço</h1>
+      <p>Mercadinho Menor Preço — São Caetano • Pacote <code>com.menorpreco.mobile</code></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. Identificação</h2>
+      <p>
+        Esta Política de Privacidade descreve como o aplicativo <strong>Menor Preço</strong>
+        (identificador de pacote <code>com.menorpreco.mobile</code>), desenvolvido por
+        <strong>Lee Brasil</strong> para o <strong>Mercadinho Menor Preço — São Caetano</strong>,
+        trata as informações e permissões no seu dispositivo Android.
+      </p>
+      <div class="info-box">
+        <strong>Responsável:</strong> Mercadinho Menor Preço — São Caetano<br />
+        <strong>CNPJ:</strong> 31.866.706/0001-64<br />
+        <strong>Endereço:</strong> Rua Nova do Camurujipe, nº 20 — São Caetano, Salvador - BA<br />
+        <strong>Desenvolvedor:</strong> Lee Brasil<br />
+        <strong>Última atualização:</strong> 29/12/2026
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Dados coletados e armazenamento local</h2>
+      <p>
+        O <strong>Menor Preço</strong> foi projetado para funcionar diretamente no seu aparelho,
+        <strong>sem exigir criação de conta própria</strong> e sem enviar automaticamente seus dados
+        pessoais para servidores do desenvolvedor.
+      </p>
+      <ul>
+        <li>
+          <strong>Armazenamento local:</strong> estoque, notas fiscais importadas, histórico recente
+          de operações (limitado às 30 mais recentes), encartes criados, preferências de tema
+          (claro/escuro/sistema) e backups ficam salvos exclusivamente na memória interna do seu
+          dispositivo.
+        </li>
+        <li>
+          <strong>Dados pessoais sensíveis:</strong> o aplicativo não coleta nome completo, CPF,
+          endereço residencial, dados bancários ou informações de saúde em servidores externos.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Permissões do dispositivo e finalidade</h2>
+      <p>As permissões solicitadas pelo aplicativo são usadas apenas para as funções abaixo:</p>
+      <ul>
+        <li>
+          <strong>Câmera (<code>CAMERA</code>):</strong> utilizada exclusivamente quando você aciona
+          o leitor de código de barras (EAN), o leitor de QR Code de notas fiscais (NFC-e), a
+          conferência de leitura via OCR local (executada no próprio aparelho) ou a captura de foto
+          de produtos no Gerador de Encartes. Nenhuma imagem é enviada automaticamente a servidores
+          do desenvolvedor.
+        </li>
+        <li>
+          <strong>Localização (<code>ACCESS_COARSE_LOCATION</code> e <code>ACCESS_FINE_LOCATION</code>):</strong>
+          opcional, usada apenas para identificar sua região e ordenar supermercados pela distância
+          quando você utiliza funções de comparação regional. Não há rastreamento de localização em
+          segundo plano.
+        </li>
+        <li>
+          <strong>Fotos e armazenamento:</strong> usados somente quando você escolhe uma imagem da
+          galeria para o encarte, exporta uma arte de encarte (PNG/JPG) para compartilhar (WhatsApp,
+          Instagram etc.) ou exporta/restaura um arquivo de backup JSON local.
+        </li>
+        <li>
+          <strong>Acesso à Internet (<code>INTERNET</code>):</strong> usado apenas sob ação direta
+          do usuário para consultar e alterar preços no sistema SambaNet, consultar ofertas e notas
+          fiscais públicas (ex.: SEFAZ-BA) e buscar fotos públicas de produtos para o encarte.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Integração com SambaNet</h2>
+      <p>
+        Quando o usuário acessa o módulo SambaNet, as credenciais informadas (CNPJ, usuário, senha
+        e cookies de sessão) são utilizadas exclusivamente para autenticar e comunicar diretamente com
+        o servidor oficial do SambaNet (<code>sambanet.getway.com.br</code>).
+      </p>
+      <p>
+        Se você ativar a opção de salvar login, esses dados ficam armazenados apenas localmente no
+        seu próprio dispositivo e podem ser removidos a qualquer momento usando o botão
+        <strong>Sair</strong> na tela do SambaNet ou em <strong>Configurações &amp; Sobre</strong>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. Compartilhamento com terceiros</h2>
+      <p>
+        <strong>Não vendemos, alugamos ou compartilhamos</strong> dados pessoais com redes de
+        anúncios, corretores de dados ou terceiros. As comunicações externas ocorrem apenas quando
+        você solicita uma consulta online ou opta por compartilhar manualmente um encarte ou arquivo
+        de backup por outros aplicativos do seu celular.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Exclusão e controle dos dados</h2>
+      <p>Você tem controle total sobre os dados armazenados no aplicativo e pode removê-los a qualquer momento:</p>
+      <ul>
+        <li>
+          <strong>Desconectar do SambaNet:</strong> toque em <strong>Sair</strong> na barra superior
+          do SambaNet ou em <strong>Configurações &amp; Sobre</strong>.
+        </li>
+        <li>
+          <strong>Limpar histórico e cache:</strong> use <strong>Limpar Histórico Recente</strong> e
+          <strong>Limpar Cache de Preços</strong> em <strong>Configurações &amp; Sobre</strong>.
+        </li>
+        <li>
+          <strong>Exclusão total:</strong> limpe os dados do app nas configurações do Android ou
+          desinstale o aplicativo para apagar definitivamente todas as informações locais.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>7. Privacidade infantil</h2>
+      <p>
+        O <strong>Menor Preço</strong> é uma ferramenta de gestão comercial e comparação de preços,
+        não sendo direcionado a crianças menores de 13 anos. Não coletamos intencionalmente dados
+        pessoais de crianças.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Alterações nesta política e contato</h2>
+      <p>
+        Esta Política de Privacidade pode ser atualizada periodicamente para refletir melhorias no
+        aplicativo ou exigências legais e da Google Play. A data de última atualização estará sempre
+        indicada no topo desta página.
+      </p>
+      <p>Em caso de dúvidas ou solicitações relacionadas à privacidade, entre em contato com o desenvolvedor:</p>
+      <div class="info-box">
+        <strong>Desenvolvedor:</strong> Lee Brasil<br />
+        <strong>E-mail:</strong> <a href="mailto:leeandersonaz09@gmail.com">leeandersonaz09@gmail.com</a>
+      </div>
+      <div class="links-row">
+        <a class="link-btn" href="https://github.com/leeandersonaz09" target="_blank" rel="noopener noreferrer">
+          GitHub (@leeandersonaz09)
+        </a>
+        <a class="link-btn secondary" href="https://play.google.com/store/apps/developer?id=Lee+AMJ+Brasil&hl=pt_BR" target="_blank" rel="noopener noreferrer">
+          Página no Google Play
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Mercadinho Menor Preço — São Caetano • Desenvolvido por Lee Brasil
+  </footer>
+</body>
+</html>
